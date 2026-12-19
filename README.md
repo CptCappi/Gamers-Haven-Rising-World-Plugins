@@ -1,6 +1,6 @@
 # Gamer’s Haven · Rising World plugins
 
-[Browse the latest release](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/latest) · [Download all 15 plugins](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/latest/download/Gamers-Haven-Community-0.9.4.5-r3.zip)
+[Browse the latest release](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/latest) · [Download all 15 plugins](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/latest/download/Gamers-Haven-Community-0.9.4.5-r4.zip)
 
 Server plugins for Rising World Unity 0.9.4.5. Pick individual ZIPs below or unpack the collection and install only the plugins you want. Each ZIP includes its own instructions. This repository hosts community downloads and documentation.
 
@@ -20,11 +20,13 @@ Server plugins for Rising World Unity 0.9.4.5. Pick individual ZIPs below or unp
 | [HavenNightVision](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/latest/download/HavenNightVision-1.0.3-community.zip) | **Work in progress** · Admin lighting with `/nightvision`. |
 | [HavenNightVote](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/latest/download/HavenNightVote-1.0.1-community.zip) | Vote for morning with `/skipnight`. Admins can use `/forceskip`. |
 | [HavenPlayRewards](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/latest/download/HavenPlayRewards-1.0.0-community.zip) | Active play and daily streak rewards via OZ Wallet using HVC. |
-| [HavenRPG](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/latest/download/HavenRPG-0.1.2-community.zip) | **Preview** · 0.1.2 · Six skills, titles, perks and crafted item quality. Reset Skills costs 3,000 HVC via OZ Wallet and keeps levels, XP and titles. Open `/skills` or `/rpg`. |
+| [HavenRPG](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/latest/download/HavenRPG-0.2.0-community.zip) | **Preview** · 0.2.0 · Seven skills, including Taming with AnimalBreeding 0.7.46. Choose perks every 10 levels through 60. Reset Skills costs 3,000 HVC via OZ Wallet and keeps levels, XP and titles. Open `/skills` or `/rpg`. |
 | [HavenSpinner](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/latest/download/HavenSpinner-0.8.1-community.zip) | Hire a weaver. Requires merchant settings, HVC, OZ dependencies and HavenCraftStorage. |
 | [RepairChest](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/latest/download/RepairChest-1.3.2-gh1.zip) | Unofficial fork with wrench, confirmation and Loot All. Install only one version. |
 
 ## Recipe progression and HavenRPG
+
+Before upgrading to 0.2.0, stop the server and back up the world and complete HavenRPG folder. Replace only the JAR. Older builds need the matching backup after profiles migrate to schema 3.
 
 HavenRPG tracks its own XP. Leave the native Rising World statistics intact when installing it or starting a new RPG season. Clearing item history in Statistics.db can make learned recipes appear locked. The distributed plugin does not require a native stats reset.
 
