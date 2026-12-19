@@ -24,6 +24,12 @@ Server plugins for Rising World Unity 0.9.4.5. Pick individual ZIPs below or unp
 | [HavenSpinner](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/latest/download/HavenSpinner-0.8.1-community.zip) | Hire a weaver. Requires merchant settings, HVC, OZ dependencies and HavenCraftStorage. |
 | [RepairChest](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/latest/download/RepairChest-1.3.2-gh1.zip) | Unofficial fork with wrench, confirmation and Loot All. Install only one version. |
 
+## Recipe progression and HavenRPG
+
+HavenRPG tracks its own XP. Leave the native Rising World statistics intact when installing it or starting a new RPG season. Clearing item history in Statistics.db can make learned recipes appear locked. The distributed plugin does not require a native stats reset.
+
+Back up your world and plugin data together. If recipes disappear after a manual reset, preserve your current save and the last pre-reset backup before attempting recovery. Replacing a whole world with an older backup can erase newer progress.
+
 ## Install and update
 
 1. Back up your world and Plugins folder. Test on a copy before going live.
