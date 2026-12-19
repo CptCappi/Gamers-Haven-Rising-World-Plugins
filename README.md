@@ -1,0 +1,40 @@
+# Gamer’s Haven · Rising World plugins
+
+[Browse the latest release](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/latest) · [Download all 15 plugins](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/latest/download/Gamers-Haven-Community-0.9.4.5-r2.zip)
+
+Server plugins for Rising World Unity 0.9.4.5. Pick individual ZIPs below or unpack the collection and install only the plugins you want. Each ZIP includes its own instructions. This repository hosts community downloads and documentation.
+
+## Choose a plugin
+
+| Download | Features and requirements |
+| --- | --- |
+| [HavenAnnouncements](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/latest/download/HavenAnnouncements-1.0.0-community.zip) | Randomized welcome, departure and PvP announcements. |
+| [HavenChatRelay](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/latest/download/HavenChatRelay-0.2.3-community.zip) | **Preview** · Public chat, kill feed and optional leaderboards. Requires a Linux bot and Discord setup. |
+| [HavenClaimRaids](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/latest/download/HavenClaimRaids-1.0.0-community.zip) | Guest damage rules and delayed offline protection for OZ claims. |
+| [HavenClaimShopStartup](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/latest/download/HavenClaimShopStartup-1.0.1-community.zip) | Checks the extra claim offer in OZ Shop with OZ Land Claim. |
+| [HavenClaimStarter](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/latest/download/HavenClaimStarter-1.0.0-community.zip) | Grants 4,000 HVC to new players via OZ Wallet. Check existing payouts first. |
+| [HavenCraftStorage](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/latest/download/HavenCraftStorage-0.2.5.zip) | Pull materials from your linked chests in OZ claims. Stack twice within one second to deposit matching items. |
+| [HavenDeathGear](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/latest/download/HavenDeathGear-0.2.1-community.zip) | Protect hotbar and equipment on death. Test recovery with disposable gear. |
+| [HavenDeathMarker](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/latest/download/HavenDeathMarker-1.0.0-community.zip) | Last-death pin for RisingWorldAtlas 1.0.1. |
+| [HavenHorseStable](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/latest/download/HavenHorseStable-1.0.3-community.zip) | Horse sales and restocking with OZ plugins and HVC. |
+| [HavenNightVision](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/latest/download/HavenNightVision-1.0.3-community.zip) | **Work in progress** · Admin lighting with `/nightvision`. |
+| [HavenNightVote](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/latest/download/HavenNightVote-1.0.1-community.zip) | Vote for morning with `/skipnight`. Admins can use `/forceskip`. |
+| [HavenPlayRewards](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/latest/download/HavenPlayRewards-1.0.0-community.zip) | Active play and daily streak rewards via OZ Wallet using HVC. |
+| [HavenRPG](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/latest/download/HavenRPG-0.1.1-community.zip) | **Preview** · Six skills, titles, perks and crafted item quality. Open `/skills` or `/rpg`. |
+| [HavenSpinner](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/latest/download/HavenSpinner-0.8.1-community.zip) | Hire a weaver. Requires merchant settings, HVC, OZ dependencies and HavenCraftStorage. |
+| [RepairChest](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/latest/download/RepairChest-1.3.2-gh1.zip) | Unofficial fork with wrench, confirmation and Loot All. Install only one version. |
+
+## Install and update
+
+1. Back up your world and Plugins folder. Test on a copy before going live.
+2. Stop the server. Read the selected README and install its dependencies separately.
+3. Place the plugin folder under `Plugins`. For updates, replace only the matching JAR and preserve settings and player data. Keep the Discord bot outside the server folder.
+4. Start the server, check the log and test the feature. To roll back, stop the server and restore the matching backup.
+
+The public builds passed local archive checks. In-game coverage varies. Night Vision remains experimental. For Discord, tell players what will be shared, verify private messages stay private and keep credentials out of public files.
+
+## Credits and feedback
+
+The unofficial RepairChest fork is based on [mahagst’s RepairChest](https://github.com/HaggerShose/rw-repair-chest). Its MIT license and the Gson license are in the download.
+
+Report issues with the plugin version, game build, steps and a short redacted log. Never include tokens, player identifiers, private settings or world data.
