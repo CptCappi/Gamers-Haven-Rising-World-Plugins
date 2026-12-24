@@ -13,7 +13,7 @@ Server plugins for Rising World Unity 0.9.4.5. Pick individual ZIPs below or unp
 
 The Discord bot route passed a live synthetic test. Webhook and fallback routing passed simulated tests. Live OZMail delivery and multiplayer crafting quantities still need confirmation. Back up your world and plugin data before updating.
 
-[Animal Breeding has its own project and releases](https://github.com/CptCappi/Rising-World-Animal-Breeding).
+[Animal Breeding 0.7.46-gh8](https://github.com/CptCappi/Rising-World-Animal-Breeding/releases/tag/v0.7.46-gh8) is available separately. It fixes crouch + right-click cutting for lettuce and pumpkins and includes the horse breeding menu on N.
 
 ## Choose a plugin
 
