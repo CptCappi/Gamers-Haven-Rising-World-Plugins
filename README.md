@@ -27,6 +27,10 @@ HavenNPCs 0.9.7 replaces the Weaver-only release. Rent a Weaver, Cook, Blacksmit
 
 Stop the server and back up the world, wallet and plugin folders. Install HavenNPCs with HavenCraftStorage 0.3.0. Preserve the HavenSpinner folder, settings, trust entry and rental data. Replace its JAR once. Configure the raid profile before enabling raids. Check each package guide and test on a copy first. Local tests covered filters, furnace batches, source chests and overflow. Multiplayer timing, animal permissions and mail delivery still need field testing.
 
+## Optional OZ Tools preview
+
+[HavenControls 0.1.0-preview](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/tag/havencontrols-0.1.0-preview) adds one OZ Tools 0.42.0 panel for installed plugin guides, personal login tips and a shortcut to manage rented workers. Admins can edit up to 14 numeric settings across five plugins when their settings files exist. Changes take effect after restart. Test on a separate world first. This preview is distributed separately from the 19-plugin collection.
+
 ## Choose a plugin
 
 | Download | Features and requirements |
