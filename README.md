@@ -8,9 +8,15 @@ Server plugins for Rising World Unity 0.9.4.5. Pick individual ZIPs below or unp
 
 ## HavenNPCs, claim raids and staff alerts
 
+### December 26, 2026 • HavenNPCs 0.9.8
+
+The Weaver wears a tunic and felt hat, the Cook a chef’s hat, the Blacksmith leather armour and fur boots, and the Millwright a work shirt and wool cap. Open **Wardrobe** to choose hats, tops, trousers and footwear from pictures. Clothing is cosmetic. Personal choices persist through moves, rental extensions and restarts. **Reset outfit** follows the current profession default.
+
+Admins can pick a default preset per profession under **OZ Tools → HavenNPCs** on OZ Tools 0.42.0. Existing personal outfits stay in place. Preserve the HavenSpinner folder when upgrading. The full collection now contains 0.9.8. The older 0.9.7 standalone archive remains available for rollback. Install only one version.
+
 ### Four workers for hire
 
-HavenNPCs 0.9.7 replaces the Weaver-only release. Rent a Weaver, Cook, Blacksmith or Millwright through the corresponding trader's Pluginshop. Find the Millwright at the Lumber & Stone trader. Open a linked chest and select the portrait to assign a worker. Interact with the worker or use /havennpcs to check time, extend, move, dismiss or collect overflow.
+HavenNPCs 0.9.8 replaces the Weaver-only release. Rent a Weaver, Cook, Blacksmith or Millwright through the corresponding trader's Pluginshop. Find the Millwright at the Lumber & Stone trader. Open a linked chest and select the portrait to assign a worker. Interact with the worker or use /havennpcs to check time, extend, move, dismiss or collect overflow.
 
 * **Weaver** spins hemp, cotton and wool. **Millwright** grinds wheat, coal, sulfur, coarse cloth, stone and sandstone.
 * **Cook** handles 22 oven recipes and 20 grill recipes, collects cooked food or churns butter with separate milk and output choices. To bake only bread, choose Foods → Deselect all → Bread dough and enable Cook food.
@@ -52,7 +58,7 @@ Stop the server and back up the world, wallet and plugin folders. Install HavenN
 | [HavenNightVote](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r12/HavenNightVote-1.0.1-community.zip) | Vote for morning with `/skipnight`. Admins can use `/forceskip`. |
 | [HavenPlayRewards](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r12/HavenPlayRewards-1.0.0-community.zip) | Active play and daily streak rewards via OZ Wallet using HVC. |
 | [HavenRPG](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r12/HavenRPG-0.2.8-community.zip) | **Preview** · 0.2.8 · Seven skills, including Taming with AnimalBreeding 0.7.46. Choose perks every 10 levels through 60. Reset Skills costs 3,000 HVC via OZ Wallet and keeps levels, XP and titles. Open `/skills` or `/rpg`. |
-| [HavenNPCs](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r12/HavenNPCs-0.9.7-community.zip) | Rent four worker types. Requires the HavenSpinner folder, merchant settings, HVC, OZ dependencies and HavenCraftStorage. |
+| [HavenNPCs](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r12/HavenNPCs-0.9.8-community.zip) | Rent four worker types. Requires the HavenSpinner folder, merchant settings, HVC, OZ dependencies and HavenCraftStorage. |
 | [RepairChest](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r12/RepairChest-1.3.2-gh1.zip) | Unofficial fork with wrench, confirmation and Loot All. Install only one version. |
 
 ## HavenRPG Mining XP per credited terrain removal
