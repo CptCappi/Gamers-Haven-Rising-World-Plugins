@@ -1,47 +1,59 @@
-# Gamerâ€™s Haven Â· Rising World plugins
+# Gamer’s Haven · Rising World plugins
 
-[Browse the latest release](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/latest) Â· [Download all 19 plugins](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r11/Gamers-Haven-Community-0.9.4.5-r11.zip)
+[Browse the latest release](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/latest) · [Download all 19 plugins](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r12/Gamers-Haven-Community-0.9.4.5-r12.zip)
 
 Server plugins for Rising World Unity 0.9.4.5. Pick individual ZIPs below or unpack the collection and install only the plugins you want. Each ZIP includes its own instructions. This repository hosts community downloads and documentation.
 
-## Rising World Unity 0.9.4.5 - r11
+## Rising World Unity 0.9.4.5 - r12
 
-* **HavenRPG 0.2.8** adds skill-colored chat for chance bonuses and reads the startup version from plugin metadata.
+## HavenNPCs, claim raids and staff alerts
 
-* **HavenWatch 0.2.0** adds review-only alerts for nearby claims, guest actions, pet attacks, flight and item spawning. Choose local logs, OZMail, Discord or an HTTPS webhook. [Set up delivery](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/blob/rw-0.9.4.5-r9/README.md#havenwatch-setup).
-* **HavenCraftStorage 0.2.8** skips packed vehicles when using Stack to prevent unusable glider items. Store each glider manually in a separate slot. It also scales resource pulls to the selected crafting quantity and shows assigned weavers on linked chests. Preserve existing chest links and opt-outs when upgrading.
+### Four workers for hire
 
-The Discord bot route passed a live synthetic test. Webhook and fallback routing passed simulated tests. Live OZMail delivery and multiplayer crafting quantities still need confirmation. Back up your world and plugin data before updating.
+HavenNPCs 0.9.7 replaces the Weaver-only release. Rent a Weaver, Cook, Blacksmith or Millwright through the corresponding trader's Pluginshop. Find the Millwright at the Lumber & Stone trader. Open a linked chest and select the portrait to assign a worker. Interact with the worker or use /havennpcs to check time, extend, move, dismiss or collect overflow.
 
-[Animal Breeding 0.7.46-gh8](https://github.com/CptCappi/Rising-World-Animal-Breeding/releases/tag/v0.7.46-gh8) is available separately. It fixes crouch + right-click cutting for lettuce and pumpkins and includes the horse breeding menu on N.
+* **Weaver** spins hemp, cotton and wool. **Millwright** grinds wheat, coal, sulfur, coarse cloth, stone and sandstone.
+* **Cook** handles 22 oven recipes and 20 grill recipes, collects cooked food or churns butter with separate milk and output choices. To bake only bread, choose Foods → Deselect all → Bread dough and enable Cook food.
+* **Blacksmith** smelts iron, gold, aluminium, tungsten and sand. Sand produces raw glass. Furnace batches hold up to 8, 24 or 60 items. Select fuel separately from inputs. Named wood species are opt-in.
+* **HavenCraftStorage 0.3.0** adds worker assignment from linked chests. Fuel can come from a separate box. Finished goods normally return to the ingredient chest. Review up to five overflow stacks and send them via OZMail. Remaining overflow queues on dismissal or expiry.
+
+### Claims and notifications
+
+**HavenClaimRaids 1.2.3** allows eligible raid damage while owners are online and for 30 minutes after logout when configured. Structures, doors and storage take half damage. Intact storage stays locked. Destroyed storage can drop loot. Owners receive alerts and offline-owner incidents also notify staff. Configure OZMail trust and a compatible private relay for Discord delivery. Owned animal protection covers attacks, pickup and rope use. Custom chicken carrying requires [Animal Breeding gh10](https://github.com/CptCappi/Rising-World-Animal-Breeding/releases/tag/v0.7.46-gh10).
+
+**HavenWatch 0.2.2** groups repeated raid activity for staff review and checks verified animal ownership to reduce false reports. Alerts require human review.
+
+### Upgrading
+
+Stop the server and back up the world, wallet and plugin folders. Install HavenNPCs with HavenCraftStorage 0.3.0. Preserve the HavenSpinner folder, settings, trust entry and rental data. Replace its JAR once. Configure the raid profile before enabling raids. Check each package guide and test on a copy first. Local tests covered filters, furnace batches, source chests and overflow. Multiplayer timing, animal permissions and mail delivery still need field testing.
 
 ## Choose a plugin
 
 | Download | Features and requirements |
 | --- | --- |
-| [HavenAnnouncements](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r11/HavenAnnouncements-1.0.0-community.zip) | Randomized welcome, departure and PvP announcements. |
-| [HavenChatRelay](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r11/HavenChatRelay-0.2.3-community.zip) | **Preview** Â· Public chat, kill feed and optional leaderboards. Requires a Linux bot and Discord setup. |
-| [HavenClaimRaids](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r11/HavenClaimRaids-1.0.0-community.zip) | Guest damage rules and delayed offline protection for OZ claims. |
-| [HavenClaimShopStartup](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r11/HavenClaimShopStartup-1.0.1-community.zip) | Checks the extra claim offer in OZ Shop with OZ Land Claim. |
-| [HavenClaimStarter](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r11/HavenClaimStarter-1.0.0-community.zip) | Grants 4,000 HVC to new players via OZ Wallet. Check existing payouts first. |
-| [HavenFerry](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r11/HavenFerry-0.5.6-community.zip) | Clickable ports and HVC fares via OZ Wallet. |
-| [HavenAdminBlueprints](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r11/HavenAdminBlueprints-1.0.1.zip) | Admin blueprint allowances and /bprefresh. |
-| [HavenPay](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r11/HavenPay-1.0.0.zip) | Send HVC to online players with /pay. |
-| [HavenCraftStorage](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r11/HavenCraftStorage-0.2.8.zip) | Pull the selected quantity from linked chests in OZ claims. Stack twice within one second to deposit matching items. |
-| [HavenDeathGear](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r11/HavenDeathGear-0.2.1-community.zip) | Protect hotbar and equipment on death. Test recovery with disposable gear. |
-| [HavenDeathMarker](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r11/HavenDeathMarker-1.0.0-community.zip) | Last-death pin for RisingWorldAtlas 1.0.1. |
-| [HavenWatch](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r11/HavenWatch-0.2.0.zip) | Claim and activity alerts. [Configure OZMail and webhooks](#havenwatch-setup). |
-| [HavenHorseStable](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r11/HavenHorseStable-1.1.1-community.zip) | Horse sales and restocking with OZ plugins and HVC. |
-| [HavenNightVision](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r11/HavenNightVision-1.0.3-community.zip) | **Work in progress** Â· Admin lighting with `/nightvision`. |
-| [HavenNightVote](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r11/HavenNightVote-1.0.1-community.zip) | Vote for morning with `/skipnight`. Admins can use `/forceskip`. |
-| [HavenPlayRewards](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r11/HavenPlayRewards-1.0.0-community.zip) | Active play and daily streak rewards via OZ Wallet using HVC. |
-| [HavenRPG](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r11/HavenRPG-0.2.8-community.zip) | **Preview** Â· 0.2.8 Â· Seven skills, including Taming with AnimalBreeding 0.7.46. Choose perks every 10 levels through 60. Reset Skills costs 3,000 HVC via OZ Wallet and keeps levels, XP and titles. Open `/skills` or `/rpg`. |
-| [HavenSpinner](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r11/HavenSpinner-0.8.2-community.zip) | Hire a weaver. Requires merchant settings, HVC, OZ dependencies and HavenCraftStorage. |
-| [RepairChest](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r11/RepairChest-1.3.2-gh1.zip) | Unofficial fork with wrench, confirmation and Loot All. Install only one version. |
+| [HavenAnnouncements](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r12/HavenAnnouncements-1.0.0-community.zip) | Randomized welcome, departure and PvP announcements. |
+| [HavenChatRelay](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r12/HavenChatRelay-0.2.3-community.zip) | **Preview** · Public chat, kill feed and optional leaderboards. Requires a Linux bot and Discord setup. |
+| [HavenClaimRaids](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r12/HavenClaimRaids-1.2.3.zip) | Guest damage rules and delayed offline protection for OZ claims. |
+| [HavenClaimShopStartup](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r12/HavenClaimShopStartup-1.0.1-community.zip) | Checks the extra claim offer in OZ Shop with OZ Land Claim. |
+| [HavenClaimStarter](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r12/HavenClaimStarter-1.0.0-community.zip) | Grants 4,000 HVC to new players via OZ Wallet. Check existing payouts first. |
+| [HavenFerry](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r12/HavenFerry-0.5.6-community.zip) | Clickable ports and HVC fares via OZ Wallet. |
+| [HavenAdminBlueprints](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r12/HavenAdminBlueprints-1.0.1.zip) | Admin blueprint allowances and /bprefresh. |
+| [HavenPay](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r12/HavenPay-1.0.0.zip) | Send HVC to online players with /pay. |
+| [HavenCraftStorage](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r12/HavenCraftStorage-0.3.0.zip) | Pull the selected quantity from linked chests in OZ claims. Stack twice within one second to deposit matching items. |
+| [HavenDeathGear](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r12/HavenDeathGear-0.2.1-community.zip) | Protect hotbar and equipment on death. Test recovery with disposable gear. |
+| [HavenDeathMarker](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r12/HavenDeathMarker-1.0.0-community.zip) | Last-death pin for RisingWorldAtlas 1.0.1. |
+| [HavenWatch](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r12/HavenWatch-0.2.2.zip) | Claim and activity alerts. [Configure OZMail and webhooks](#havenwatch-setup). |
+| [HavenHorseStable](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r12/HavenHorseStable-1.1.1-community.zip) | Horse sales and restocking with OZ plugins and HVC. |
+| [HavenNightVision](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r12/HavenNightVision-1.0.3-community.zip) | **Work in progress** · Admin lighting with `/nightvision`. |
+| [HavenNightVote](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r12/HavenNightVote-1.0.1-community.zip) | Vote for morning with `/skipnight`. Admins can use `/forceskip`. |
+| [HavenPlayRewards](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r12/HavenPlayRewards-1.0.0-community.zip) | Active play and daily streak rewards via OZ Wallet using HVC. |
+| [HavenRPG](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r12/HavenRPG-0.2.8-community.zip) | **Preview** · 0.2.8 · Seven skills, including Taming with AnimalBreeding 0.7.46. Choose perks every 10 levels through 60. Reset Skills costs 3,000 HVC via OZ Wallet and keeps levels, XP and titles. Open `/skills` or `/rpg`. |
+| [HavenNPCs](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r12/HavenNPCs-0.9.7-community.zip) | Rent four worker types. Requires the HavenSpinner folder, merchant settings, HVC, OZ dependencies and HavenCraftStorage. |
+| [RepairChest](https://github.com/CptCappi/Gamers-Haven-Rising-World-Plugins/releases/download/rw-0.9.4.5-r12/RepairChest-1.3.2-gh1.zip) | Unofficial fork with wrench, confirmation and Loot All. Install only one version. |
 
 ## HavenRPG Mining XP per credited terrain removal
 
-Prospect awards 20â€“50 gold, tungsten or aluminum ore per successful roll on regular stone. The level 10 chance remains 0.7%. Only ore that fits in your inventory is awarded.
+Prospect awards 20–50 gold, tungsten or aluminum ore per successful roll on regular stone. The level 10 chance remains 0.7%. Only ore that fits in your inventory is awarded.
 
 - 0.25 XP for dirt, dry dirt, sand and gravel
 - 0.5 XP for regular stone
@@ -67,7 +79,7 @@ Install only the HavenWatch folder under Plugins. Keep the relay folder outside 
 
 1. Install OZ Mail 0.5.3 with plugin system reports. Start it once to generate world settings, then stop the server and back up both plugin folders.
 2. Open `Plugins/OZMail/settings.<world>.json` for the active world. Find the existing `trustedPluginSenders` array and append `"HavenWatch"` with the exact capitalization. Preserve every existing entry and separate entries with commas.
-3. In `Plugins/HavenWatch/watch.properties`, replace the example IDs with trusted moderatorsâ€™ **in-game database IDs**. Use players who have joined this world and have known names. Steam and Discord IDs will not work.
+3. In `Plugins/HavenWatch/watch.properties`, replace the example IDs with trusted moderators’ **in-game database IDs**. Use players who have joined this world and have known names. Steam and Discord IDs will not work.
 
 ```properties
 delivery=mail
@@ -79,7 +91,7 @@ timezone=UTC
 ### Discord webhook or custom HTTPS webhook
 
 1. Set `delivery=relay` in watch.properties. For OZMail fallback, complete the mail setup above and change only the delivery value to `relay-mail`.
-2. For Discord, create a webhook under the private staff channelâ€™s **Edit Channel â†’ Integrations â†’ Webhooks**. Copy its URL and the channel ID (enable Developer Mode to copy IDs). Check channel permissions before testing. No bot token is needed.
+2. For Discord, create a webhook under the private staff channel’s **Edit Channel → Integrations → Webhooks**. Copy its URL and the channel ID (enable Developer Mode to copy IDs). Check channel permissions before testing. No bot token is needed.
 3. Create the outbox directory beside the JAR. Let the game write files there and give one restricted worker account permission to read files and rename them in that directory. Supply these variables through a protected service environment file outside the repository. Replace all placeholders.
 
 ```ini
@@ -108,6 +120,6 @@ The public builds passed local archive checks. In-game coverage varies. Night Vi
 
 ## Credits and feedback
 
-The unofficial RepairChest fork is based on [mahagstâ€™s RepairChest](https://github.com/HaggerShose/rw-repair-chest). Its MIT license and the Gson license are in the download.
+The unofficial RepairChest fork is based on [mahagst’s RepairChest](https://github.com/HaggerShose/rw-repair-chest). Its MIT license and the Gson license are in the download.
 
 Report issues with the plugin version, game build, steps and a short redacted log. Never include tokens, player identifiers, private settings or world data.
